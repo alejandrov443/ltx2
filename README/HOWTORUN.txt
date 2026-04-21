@@ -1,0 +1,10 @@
+(base)
+Arrowdyne@DESKTOP-C33C0MK MINGW64 /c/LTX-2-OPTIMIZED (main)
+$ export PYTHONPATH="$PWD/packages/ltx-pipelines/src:$PWD/packages/ltx-core/src"
+(base)
+Arrowdyne@DESKTOP-C33C0MK MINGW64 /c/LTX-2-OPTIMIZED (main)
+$ python web_ui_v4.py
+* Running on local URL:  http://0.0.0.0:7860
+
+
+

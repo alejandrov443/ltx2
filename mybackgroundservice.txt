@@ -1,0 +1,119 @@
+we might need
+
+    //private async Task<string> MonitorApi()
+    //{
+    //    var client = _httpClientFactory.CreateClient();
+
+    //    var pythonApiUrl = "https://suddenly-tells-thousand-prospects.trycloudflare.com/monitor";
+    //    var apiKey = "supersecretkey";
+
+    //    client.DefaultRequestHeaders.TryAddWithoutValidation("x-api-key", apiKey);
+
+    //    using var content = new StringContent(""); // empty body
+
+    //    var response = await client.PostAsync(pythonApiUrl, content);
+    //    response.EnsureSuccessStatusCode();
+
+    //    var json = await response.Content.ReadAsStringAsync();
+
+    //    Console.WriteLine("Monitor: " + json);
+
+    //    return json;
+    //}
+
+
+
+    //private async Task<string> CancelApi()
+    //{
+    //    var client = _httpClientFactory.CreateClient();
+
+    //    var pythonApiUrl = "https://mysimon-papua-defence-interim.trycloudflare.com/cancel";
+    //    var apiKey = "supersecretkey";
+
+    //    client.DefaultRequestHeaders.TryAddWithoutValidation("x-api-key", apiKey);
+
+    //    var response = await client.PostAsync(pythonApiUrl, null);
+    //    response.EnsureSuccessStatusCode();
+
+    //    var json = await response.Content.ReadAsStringAsync();
+
+    //    Console.WriteLine("Cancelled: " + json);
+
+    //    return json;
+    //}
+
+
+
+}
+
+//public class PythonServer
+//{
+//    private Process process;
+
+//    public void Start()
+//    {
+//        var commands = @"";
+
+//        ProcessStartInfo psi = new ProcessStartInfo
+//        {
+//            FileName = "cmd.exe",
+//            Arguments = $"/k \"{commands}\"",
+//            UseShellExecute = true,
+//            CreateNoWindow = false
+//        };
+
+//        process = Process.Start(psi);
+//    }
+
+//    public void Restart()
+//    {
+//        if (process != null && !process.HasExited)
+//        {
+//            process.Kill();
+//            process.WaitForExit();
+//        }
+
+//        Start();
+//    }
+//}
+
+
+//public class PythonServer
+//{
+//    private Process process;
+
+//    public void Start()
+//    {
+//        var bashPath = @"C:\Program Files\Git\bin\bash.exe";
+
+//        var commands = @"
+//source /c/Users/Arrowdyne/miniconda3/etc/profile.d/conda.sh
+//conda activate base
+//export PYTHONPATH=""$PWD/packages/ltx-pipelines/src:$PWD/packages/ltx-core/src""
+//python web_ui_v4.py
+//exec bash
+//";
+
+//        ProcessStartInfo psi = new ProcessStartInfo
+//        {
+//            FileName = bashPath,
+//            Arguments = $"-c \"{commands}\"",
+//            WorkingDirectory = @"C:\LTX-2-OPTIMIZED",
+//            UseShellExecute = true,
+//            CreateNoWindow = false
+//        };
+
+//        process = Process.Start(psi);
+//    }
+
+//    public void Restart()
+//    {
+//        if (process != null && !process.HasExited)
+//        {
+//            process.Kill();
+//            process.WaitForExit();
+//        }
+
+//        Start();
+//    }
+//}

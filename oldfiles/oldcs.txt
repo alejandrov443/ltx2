@@ -1,0 +1,43 @@
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.RazorPages;
+using System.Diagnostics;
+using System.Text;
+using System.Text.Json;
+
+namespace BitVid11.Pages
+{
+    public class GenerateVideoModel : PageModel
+    {
+        [BindProperty]
+        public string Prompt { get; set; }
+
+        public string Result { get; set; }
+
+        public void OnPost()
+        {
+            string pythonExe = @"C:\Users\Arrowdyne\miniconda3\python.exe";
+            string scriptPath = @"C:\LTX-2-OPTIMIZED\ltx2vid.py";
+            string pipelinesPath = @"C:\LTX-2-OPTIMIZED\packages\ltx-pipelines\src";
+            string corePath = @"C:\LTX-2-OPTIMIZED\packages\ltx-core\src";
+
+            string escapedPrompt = Prompt.Replace("\"", "\\\"");
+
+            string cmdArgs = $@"/k cd /d C:\LTX-2-OPTIMIZED && " +
+                             $"set PYTHONPATH={pipelinesPath};{corePath} && " +
+                             $"\"{pythonExe}\" \"{scriptPath}\" \"{escapedPrompt}\"";
+
+            var psi = new ProcessStartInfo
+            {
+                FileName = "cmd.exe",
+                Arguments = cmdArgs,
+                UseShellExecute = true,
+                CreateNoWindow = false
+            };
+
+            Process.Start(psi);
+
+            Result = "Python script launched in new CMD window!";
+        }
+
+    }
+}

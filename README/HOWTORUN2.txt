@@ -1,0 +1,12 @@
+ uvicorn ltx2_api2:app --host 0.0.0.0 --port 8000 --reload
+
+ then 
+
+ (base)
+Arrowdyne@DESKTOP-C33C0MK MINGW64 /c/LTX-2-OPTIMIZED (main)
+$ export PYTHONPATH="$PWD/packages/ltx-pipelines/src:$PWD/packages/ltx-core/src"
+(base)
+Arrowdyne@DESKTOP-C33C0MK MINGW64 /c/LTX-2-OPTIMIZED (main)
+$ python web_ui_v4.py
+* Running on local URL:  http://0.0.0.0:7860
+* To create a public link, set `share=True` in `launch()`.

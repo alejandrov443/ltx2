@@ -1,0 +1,9 @@
+ltx 2 distilled comfyui - 3 minutes 38 seconds - 10 second video - 
+A man in a black and white tuxedo stands motionless in a small, red-tiled bathroom, facing a mirror. The camera sits just behind his right shoulder, framing both his back and his solemn reflection. Suddenly, he opens his mouth and begins to sing opera in Italian: "La donna è mobile, qual piuma al vento." Rich, resonant notes echo through the space. As his voice climbs in pitch, his brows lift, and his expression becomes more passionate, almost vulnerable. The overhead lighting casts a sharp glow on his face and tuxedo, reflecting in the glossy red tiles around him. The camera is static
+width - 1280 - height - 720 - framecount 242
+
+ltx 2 comfyui - 5 minutes 30 seconds - 10 second video
+same prompt
+width 1280
+height 720
+framecount 242
